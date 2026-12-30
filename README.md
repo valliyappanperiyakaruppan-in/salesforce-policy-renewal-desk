@@ -24,4 +24,4 @@ In Flow Builder add an Apex action named **Policy Renewal Routing**. Supply days
 - -1, false, false → Expired
 - null, true, false → Invalid input
 
-Includes boundary cases and a mixed batch of 200 inputs. Salesforce org execution is pending.
+Both Apex tests passed in Salesforce Developer Edition on 30 December 2026. The tests cover boundary conditions and the output order of a mixed batch of 200 inputs.
